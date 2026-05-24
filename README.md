@@ -2,7 +2,7 @@
 
 **Senior Full Stack Engineer** · 15 years building products people love · Dallas–Fort Worth
 
-I turned a 1.2★ app into a 4.4★ app in 30 days. Not with a rebrand — with clear thinking, honest feedback, and a team rallied around a shared goal.
+I turned a 1.2★ app into a 4.4★ app in 30 days. Not with a rebrand, but with clear thinking, honest feedback, and a team rallied around a shared goal.
 
 -----
 
